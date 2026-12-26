@@ -1,42 +1,47 @@
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Devesh Gautam, full stack developer in Pune, India" width="100%">
+  <img src="assets/banner-light.svg" alt="Devesh Gautam: automation, data engineering and AI applications" width="100%">
 </picture></p>
 
-Hi, I'm Devesh. I build web apps, automation and data projects, mostly with **JavaScript** and **Python**.
+Hi, I'm Devesh, from Pune, India. I automate things, work in data engineering with **Databricks** and
+**Microsoft Fabric**, and build **AI-powered applications**.
 
-I'm still learning computer science, and I'm happy to work together on anything JavaScript or Python.
+I'm happy to work together on anything to do with automation, data or AI.
 I'm also Spider-Man, but please don't tell anyone. 🕷️
 
 **[LinkedIn](https://www.linkedin.com/in/devesh-gautam-79411a1b6/)** &nbsp;·&nbsp; **[Email me](mailto:deveshgautam2022@gmail.com)** &nbsp;·&nbsp; [Instagram](https://www.instagram.com/mr.deveshgautam/) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/devesh.gautam.758737/)
 
-## Featured project
+## Featured project: Asha
 
-<a href="https://github.com/DeveshGautam2000/Pig-Game"><img src="assets/pig-game.png" alt="Pig Game in the middle of a turn, with each player's score, a dice and the Roll and Hold buttons" width="100%"></a>
+<a href="https://github.com/DeveshGautam2000/asha"><img src="assets/asha.png" alt="Asha offering open times for a clinic visit, with the details so far beside them" width="100%"></a>
 
-### [Pig Game](https://github.com/DeveshGautam2000/Pig-Game)
+**[Asha](https://github.com/DeveshGautam2000/asha)** is an AI-powered application that handles clinic calls from start to
+finish. Patients book, move or cancel visits in their own words, and staff take over when a person is needed. It's a demo,
+and all of its data is made up.
 
-A two-player dice game. Keep rolling to build your score, but roll a 1 and you lose the turn's points.
-
-- Built with plain HTML, CSS and JavaScript, with no framework
-- Choose the target score, rename the players and keep a tally of wins
-- Play with the keyboard, or on a phone
+- **AI where it helps:** a language model understands free text, a LangGraph agent runs the conversation, and clinic
+  answers are found by meaning
+- **Code where it matters:** the model never makes a booking itself, and possible emergencies are checked first
+- **Tested automatically:** over 1,000 tests and 22 practice conversations run on every change
 
 ## What I work with
 
-**Most often**
+| Area | Tools |
+|---|---|
+| **Data engineering** | Databricks, Microsoft Fabric |
+| **AI applications** | LangGraph, ChromaDB, OpenRouter models |
+| **Automation and back end** | Python, FastAPI, Django, Flask, Node.js, Express, GitHub Actions |
+| **Databases** | SQLite, MongoDB |
+| **Front end** | JavaScript, TypeScript, React, Next.js, Vue |
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-main-dark.svg">
-  <img src="assets/skills-main-light.svg" alt="JavaScript, Python, HTML, CSS and Git" width="272">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="" width="496">
 </picture></p>
 
-**Also**, along with Ethereum
+## More projects
 
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-more-dark.svg">
-  <img src="assets/skills-more-light.svg" alt="TypeScript, C, C++, React, Redux, Next.js, Vue, Sass, Bootstrap, jQuery, Node.js, Express, Django, Flask, MongoDB, Babel and Heroku" width="496">
-</picture></p>
+- **[Pig Game](https://github.com/DeveshGautam2000/Pig-Game):** a two-player dice game in plain HTML, CSS and JavaScript
 
 ---
 
