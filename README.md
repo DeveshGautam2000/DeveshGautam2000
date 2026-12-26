@@ -1,7 +1,7 @@
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Devesh Gautam, full stack developer in Pune, India" width="100%">
-</picture>
+</picture></p>
 
 Hi, I'm Devesh. I build web apps, automation and data projects, mostly with **JavaScript** and **Python**.
 
@@ -26,17 +26,17 @@ A two-player dice game. Keep rolling to build your score, but roll a 1 and you l
 
 **Most often**
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-main-dark.svg">
-  <img src="assets/skills-main-light.svg" alt="JavaScript, Python, HTML, CSS and Git" height="48">
-</picture>
+  <img src="assets/skills-main-light.svg" alt="JavaScript, Python, HTML, CSS and Git" width="272">
+</picture></p>
 
 **Also**, along with Ethereum
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-more-dark.svg">
-  <img src="assets/skills-more-light.svg" alt="TypeScript, C, C++, React, Redux, Next.js, Vue, Sass, Bootstrap, jQuery, Node.js, Express, Django, Flask, MongoDB, Babel and Heroku" height="104">
-</picture>
+  <img src="assets/skills-more-light.svg" alt="TypeScript, C, C++, React, Redux, Next.js, Vue, Sass, Bootstrap, jQuery, Node.js, Express, Django, Flask, MongoDB, Babel and Heroku" width="496">
+</picture></p>
 
 ---
 
