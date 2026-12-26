@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Devesh Gautam: automation, data engineering and AI applications" width="100%">
+  <img src="assets/banner-light.svg" alt="Devesh Gautam: Automation, Data Engineering and AI Apps" width="100%">
 </picture></p>
 
 Hi, I'm Devesh, from Pune, India. I automate things, work in data engineering with **Databricks** and
